@@ -1,1 +1,1 @@
-GDG Ghana.
+Powered by GDG Accra.
