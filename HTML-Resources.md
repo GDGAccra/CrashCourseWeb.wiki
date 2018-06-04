@@ -1,0 +1,1 @@
+This will have resources on html
