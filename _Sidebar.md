@@ -1,5 +1,1 @@
-Home
-Git
-HTML
-CSS
-JS
+GIT
