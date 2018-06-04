@@ -1,0 +1,1 @@
+This is page on JS resources
