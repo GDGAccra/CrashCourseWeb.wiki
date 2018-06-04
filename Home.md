@@ -20,12 +20,13 @@ This will eventually open up paths into the many fields, frameworks, tools and t
  - In the scenario, where this is taken in a class, your facilitator will monitor these actions via the project 
    tabs, thus will have to have your github handles.
 
+
 ### What will you need to complete this crash course?
 
  - Obviously a computer
  - Internet connectivity
  - A Github account
- - A text editor - Check Wiki , any will do
+ - A text editor: [Atom](https://atom.io/), [VSCode](https://code.visualstudio.com/), [Sublime](https://www.sublimetext.com/), [Brackets](http://brackets.io/) These work on all platforms, no preference here. Choose any you like, there are a lot of 'vs' guides out on the internet.
  - The interest/passion to learn.
 
 
