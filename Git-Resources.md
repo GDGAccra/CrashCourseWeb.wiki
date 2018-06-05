@@ -1,6 +1,6 @@
 Here is a basic overview of how Git works:
 
- - Create a "repository" (project) with a git hosting tool (like Bitbucket)
+ - Create a "repository" (project) with a git hosting tool (like Github or Bitbucket)
  - Copy (or clone) the repository to your local machine
  - Add a file to your local repo and "commit" (save) the changes
  - "Push" your changes to your master branch
