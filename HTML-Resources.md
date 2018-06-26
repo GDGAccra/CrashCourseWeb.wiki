@@ -7,3 +7,23 @@ These tags are not rendered by a browser, but rather tell a browser what to do w
 * https://www.sitepoint.com/a-basic-html5-template/
 * https://www.w3schools.com/html/html_intro.asp
 * [Complete beginners start here](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web)
+
+
+## Basic Structure of an HTML page
+````
+<!doctype html>
+
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+
+  <title>The Basic Structure of a page</title>
+  <meta name="description" content="Description for the basic page"> 
+</head>
+
+<body>
+ 
+</body>
+</html>
+
+````
