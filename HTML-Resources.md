@@ -7,6 +7,7 @@ These tags are not rendered by a browser, but rather tell a browser what to do w
 * https://www.sitepoint.com/a-basic-html5-template/
 * https://www.w3schools.com/html/html_intro.asp
 * [Complete beginners start here](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web)
+* [Html Tags](https://www.w3schools.com/Tags/default.asp)
 
 
 ## Basic Structure of an HTML page
