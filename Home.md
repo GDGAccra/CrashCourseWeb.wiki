@@ -29,4 +29,4 @@ This will eventually open up paths into the many fields, frameworks, tools and t
  - A text editor: [Atom](https://atom.io/), [VSCode](https://code.visualstudio.com/), [Sublime](https://www.sublimetext.com/), [Brackets](http://brackets.io/) These work on all platforms, no preference here. Choose any you like, there are a lot of 'vs' guides out on the internet.
  - The interest/passion to learn.
 
-
+#### You could also practice and try out some code samples on  [codepen](https://codepen.io/)
